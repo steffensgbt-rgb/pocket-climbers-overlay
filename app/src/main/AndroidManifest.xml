@@ -1,5 +1,9 @@
+
 <?xml version="1.0" encoding="utf-8"?>
 <manifest xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <uses-permission
+        android:name="android.permission.SYSTEM_ALERT_WINDOW" />
 
     <application
         android:label="Pocket Climbers"
@@ -7,7 +11,7 @@
         android:supportsRtl="true">
 
         <activity
-            android:name=".MainActivity"
+            android:name="de.pocketclimbers.overlay.MainActivity"
             android:exported="true">
 
             <intent-filter>
@@ -16,6 +20,10 @@
             </intent-filter>
 
         </activity>
+
+        <service
+            android:name="de.pocketclimbers.overlay.ClimberOverlayService"
+            android:exported="false" />
 
     </application>
 
